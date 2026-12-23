@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ficus Ginseng Geschenk</title>
+<meta name="claude:search" content="Eine weihnachtliche Geschenkseite zu einem kleinen Ficus Ginseng Bäumchen. Sie erzählt eine kurze philosophische Geschichte über Wachsen, Nachkürzen und eine starke Mitte und enthält eine Pflegeanleitung. Dunkelgrüne Winternacht mit Schneefall, ein gezeichnetes Bäumchen, das wächst, und eine kleine Schnitt-Animation. Ähnlich einer Grußkarte oder Pflanzenkarte zum Scannen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e2a21;--deep:#09201a;--ink:#f3eee2;--soft:#c9d6cc;--gold:#e9b949;--berry:#d2423a;--leaf:#5fae6e;--trunk:#8a6243}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0 0 .5em}
+h1{font-size:clamp(38px,7vw,60px)}
+h2{font-size:clamp(30px,5vw,44px)}
+h3{font-size:24px;margin-bottom:.25em}
+p{margin:0 0 1em}
+.band{padding-block:clamp(36px,6vw,80px);padding-inline:max(5vw,18px)}
+.wrap{max-width:1100px;margin:0 auto}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+main{position:relative;z-index:1}
+
+.hero{min-height:92vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,4vw,56px);align-items:center;background:radial-gradient(ellipse at 70% 40%,#1c4a3a 0,var(--bg) 60%)}
+.hero .for{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(26px,4vw,36px);color:var(--gold);margin-bottom:.2em}
+.hero .lead{font-size:19px;color:var(--soft);max-width:30em}
+.hero svg{width:100%;max-height:78vh;display:block}
+.go{display:inline-block;margin-top:12px;color:var(--bg);background:var(--gold);padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:700;min-height:44px}
+.go:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;min-height:auto}.hero svg{max-height:56vh}.hero .art{order:-1}}
+
+.draw{stroke-dasharray:var(--l);stroke-dashoffset:var(--l);animation:draw 2.4s ease-out forwards;animation-delay:var(--d,0s)}
+@keyframes draw{to{stroke-dashoffset:0}}
+.pop{transform-box:fill-box;transform-origin:center;transform:scale(0);animation:pop .7s cubic-bezier(.3,1.6,.5,1) forwards;animation-delay:var(--d,2s)}
+@keyframes pop{to{transform:scale(1)}}
+.glow{animation:glow 3s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.55}to{opacity:1}}
+
+.story{background:var(--deep)}
+.story .wrap{max-width:760px}
+.story p{font-size:19px}
+.story p:first-of-type::first-letter{font-family:"Cormorant Garamond",serif;font-size:3.4em;float:left;line-height:.8;padding:.08em .1em 0 0;color:var(--gold)}
+.story .wish{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(24px,3.6vw,30px);color:var(--gold);line-height:1.25;margin-top:1.4em}
+
+.cut{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,4vw,48px);align-items:center}
+.cut svg{width:100%;max-width:440px;display:block;margin:0 auto}
+@media(max-width:760px){.cut{grid-template-columns:1fr}}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+button{font:inherit;font-weight:700;min-height:44px;padding:10px 20px;border-radius:999px;border:2px solid var(--gold);background:var(--gold);color:var(--bg);cursor:pointer}
+button.ghost{background:transparent;color:var(--gold)}
+#shoot,#side1,#side2{transition:stroke-dashoffset 1.4s ease}
+#tip{transition:opacity .4s}
+.cutdone #shoot{stroke-dashoffset:112}
+.cutdone #tip{opacity:0}
+#side1,#side2{stroke-dashoffset:120}
+.cutdone #side1,.cutdone #side2{stroke-dashoffset:0;transition-delay:.9s}
+.nl{opacity:0;transition:opacity .5s 2s}
+.cutdone .nl{opacity:1}
+.step{color:var(--soft);min-height:3.2em}
+
+.care{background:var(--deep)}
+.care ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 40px}
+.care li{padding-top:14px;border-top:1px solid #2c5244}
+.care li b{display:block;font-family:"Cormorant Garamond",serif;font-size:26px;color:var(--gold);font-weight:600;margin-bottom:4px}
+.care .src{font-size:14px;color:var(--soft);margin-top:28px}
+
+.glass{display:grid;grid-template-columns:120px minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:560px){.glass{grid-template-columns:1fr}.glass svg{width:90px}}
+.glass ol{padding-left:1.2em;margin:0}
+.glass li{margin-bottom:.6em}
+
+.warn{background:var(--berry);color:#fff}
+.warn .wrap{max-width:760px}
+.warn h2{font-size:32px}
+
+footer{text-align:center}
+footer p{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(26px,4vw,34px);color:var(--gold);margin:0}
+footer small{display:block;color:var(--soft);margin-top:10px;font-size:14px}
+
+@media(prefers-reduced-motion:reduce){
+  .draw{animation:none;stroke-dashoffset:0}
+  .pop{animation:none;transform:none}
+  .glow{animation:none}
+  #shoot,#side1,#side2,#tip,.nl{transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<main>
+
+<section class="band hero">
+  <div class="wrap" style="max-width:none">
+    <div class="for" id="for">Für dich</div>
+    <h1>Ein kleiner Baum, der mit dir wächst</h1>
+    <p class="lead">Zu Weihnachten bekommst du keinen fertigen Baum, sondern einen Anfang. Was daraus wird, entscheidet sich nicht heute, sondern in vielen kleinen Momenten.</p>
+    <a class="go" href="#geschichte">Die Geschichte lesen</a>
+  </div>
+  <div class="art">
+    <svg viewBox="0 0 400 460" role="img" aria-label="Gezeichneter Ficus Ginseng mit knorrigem Stamm in einer Schale, darüber ein Stern">
+      <defs>
+        <linearGradient id="pot" x1="0" x2="1"><stop offset="0" stop-color="#a5523a"/><stop offset="1" stop-color="#6f3324"/></linearGradient>
+        <radialGradient id="star"><stop offset="0" stop-color="#fff6d6"/><stop offset="1" stop-color="#e9b949" stop-opacity="0"/></radialGradient>
+      </defs>
+      <circle class="glow" cx="300" cy="70" r="46" fill="url(#star)"/>
+      <path class="glow" d="M300 52l5 13 14 1-11 9 4 14-12-8-12 8 4-14-11-9 14-1z" fill="#f6d77a"/>
+      <ellipse cx="200" cy="430" rx="150" ry="14" fill="#06150f" opacity=".6"/>
+      <!-- trunk -->
+      <path class="draw" style="--l:420" d="M190 380 C170 340 210 320 196 285 C186 260 150 250 160 215 C168 190 200 190 205 160" fill="none" stroke="var(--trunk)" stroke-width="26" stroke-linecap="round"/>
+      <path class="draw" style="--l:420" d="M190 380 C170 340 210 320 196 285 C186 260 150 250 160 215 C168 190 200 190 205 160" fill="none" stroke="#b08460" stroke-width="6" stroke-linecap="round" transform="translate(-6 0)"/>
+      <path class="draw" style="--l:200;--d:.9s" d="M172 232 C140 220 110 222 90 200" fill="none" stroke="var(--trunk)" stroke-width="11" stroke-linecap="round"/>
+      <path class="draw" style="--l:200;--d:1.1s" d="M198 270 C240 262 270 250 292 222" fill="none" stroke="var(--trunk)" stroke-width="11" stroke-linecap="round"/>
+      <path class="draw" style="--l:160;--d:1.3s" d="M204 168 C230 150 250 128 262 104" fill="none" stroke="var(--trunk)" stroke-width="8" stroke-linecap="round"/>
+      <path class="draw" style="--l:160;--d:1.4s" d="M202 175 C180 150 160 138 140 128" fill="none" stroke="var(--trunk)" stroke-width="8" stroke-linecap="round"/>
+      <!-- leaf clouds -->
+      <g id="leaves"></g>
+      <!-- pot -->
+      <path d="M90 372 h220 l-18 58 h-184z" fill="url(#pot)"/>
+      <rect x="80" y="362" width="240" height="18" rx="6" fill="#b8634a"/>
+      <ellipse cx="200" cy="372" rx="108" ry="6" fill="#3b2418"/>
+      <path d="M150 392 l8 0 M240 400 l10 0" stroke="#d27a5f" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+    </svg>
+  </div>
+</section>
+
+<section class="band story" id="geschichte">
+  <div class="wrap">
+    <h2>Das Bäumchen mit der starken Mitte</h2>
+    <p>In Südostasien wächst eine Feige, die sich Zeit lässt. Sie will nicht schnell groß werden, sondern stark. Bei den Pflanzen aus der Gärtnerei verdicken sich die Wurzeln zu einer knorrigen Knolle, die an eine Ginsengwurzel erinnert. Daher hat sie ihren Namen: Ficus Ginseng.</p>
+    <p>Dein Bäumchen hat noch keine Knolle. Es ist ein Steckling, den ich selbst bewurzelt habe: ein kleines Stück Baum, das gerade lernt, auf eigenen Wurzeln zu stehen. Ein bisschen wie du gerade.</p>
+    <p>Lässt man so einen Baum einfach machen, wächst er in alle Richtungen. Lange, dünne Triebe greifen ins Leere, und die Kraft verteilt sich überall ein bisschen. Deshalb schaut man ihn sich von Zeit zu Zeit genau an und fragt: Welcher Trieb bringt den Baum weiter? Welcher kostet nur Kraft?</p>
+    <p>Den einen lässt man stehen, den anderen kürzt man ein. Das Erstaunliche ist: Genau dort, wo man schneidet, verzweigt er sich neu. Der Schnitt nimmt ihm nichts, er macht ihn dichter und stabiler. Mit den Jahren wird der Stamm kräftig, verdreht sich, bekommt Ecken und Biegungen. Kein Ficus sieht aus wie ein anderer, jede Kurve erzählt, wie er gewachsen ist.</p>
+    <p>Mit uns ist es nicht so anders. Gerade in den Jahren, in denen du jetzt bist, wächst vieles gleichzeitig in alle Richtungen: Ausbildung, Studium, Freunde, Pläne, Zweifel. Das ist gut so. Stark wird man trotzdem nicht, indem man alles auf einmal will, sondern indem man ab und zu innehält, ehrlich auf sich schaut und das nachkürzt, was einem nur Kraft nimmt. Nicht aus Strenge, sondern damit das Wichtige Platz bekommt.</p>
+    <p>Der Baum braucht nicht viel, aber das regelmäßig: Licht, Wasser, einen festen Platz. Zu viel Wasser lässt die Wurzeln faulen, zu wenig lässt sie vertrocknen. Auch das gilt für Menschen. Es kommt auf das Maß an und auf die Beständigkeit, nicht auf große Gesten.</p>
+    <p>Wenn du also gießt, dann gieß ein bisschen auch dich selbst. Und wenn du schneidest, frag dich, was in deinem Leben gerade zu lang geworden ist.</p>
+    <p class="wish">Möge dein Bäumchen mit dir wachsen, und mögt ihr beide eine starke Mitte bekommen.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap cut">
+    <div>
+      <h2>Schneiden heißt wachsen</h2>
+      <p>So funktioniert der Trick beim Ficus: Ein langer Trieb wird eingekürzt, und an der Schnittstelle treiben zwei neue aus. Aus einem dünnen Ast werden zwei, die Krone wird dichter.</p>
+      <p class="step" id="step" aria-live="polite">Ein Trieb mit acht Blättern. Er ist lang geworden.</p>
+      <div class="btns">
+        <button id="doCut" type="button">Schneiden</button>
+        <button id="reset" type="button" class="ghost">Nochmal</button>
+      </div>
+    </div>
+    <svg id="cutSvg" viewBox="0 0 300 300" role="img" aria-label="Animation: ein langer Trieb wird gekürzt, danach wachsen zwei neue Seitentriebe">
+      <path d="M150 300 C150 250 146 220 150 190" stroke="var(--trunk)" stroke-width="14" fill="none" stroke-linecap="round"/>
+      <path id="shoot" d="M150 192 C152 150 160 110 158 40" stroke="var(--trunk)" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="160" stroke-dashoffset="0"/>
+      <g id="tip"></g>
+      <g id="base"></g>
+      <path id="side1" d="M151 152 C130 130 112 118 96 96" stroke="var(--trunk)" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="120"/>
+      <path id="side2" d="M151 152 C172 130 190 118 206 96" stroke="var(--trunk)" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="120"/>
+      <g class="nl" id="newLeaves"></g>
+      <g id="scissors" opacity="0" transform="translate(178 140)">
+        <circle cx="14" cy="-8" r="7" fill="none" stroke="var(--gold)" stroke-width="3"/>
+        <circle cx="14" cy="10" r="7" fill="none" stroke="var(--gold)" stroke-width="3"/>
+        <path d="M8 -4 L-24 6 M8 6 L-24 -4" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section class="band care" id="pflege">
+  <div class="wrap">
+    <h2>So bleibt dein Ficus gesund</h2>
+    <ul>
+      <li><b>Platz</b>Hell, aber ohne pralle Mittagssonne hinter der Scheibe. Ein Ost- oder Westfenster ist ideal. Such ihm einen festen Platz: Umstellen nimmt er übel und wirft dann Blätter ab.</li>
+      <li><b>Wärme</b>Normale Zimmertemperatur, nie unter 15&nbsp;°C. Keine kalte Zugluft und nicht direkt über die Heizung.</li>
+      <li><b>Gießen</b>Fingerprobe: Fühlt sich die oberste Erdschicht trocken an, gründlich gießen. Wasser, das nach einer Viertelstunde noch im Übertopf steht, wegschütten. Am besten zimmerwarmes, kalkarmes Wasser.</li>
+      <li><b>Luft</b>Bei trockener Heizungsluft die Blätter ab und zu mit kalkarmem Wasser besprühen. Das beugt auch Spinnmilben vor.</li>
+      <li><b>Dünger</b>Von März bis September alle zwei Wochen etwas Grünpflanzen- oder Bonsaidünger, schwach dosiert. Im Winter kaum oder gar nicht.</li>
+      <li><b>Schneiden</b>Einen neuen Trieb sechs bis acht Blätter bilden lassen, dann auf zwei bis drei Blätter einkürzen. Zweige, die nach innen wachsen oder sich kreuzen, ganz entfernen. Am besten klappt das im Frühjahr.</li>
+      <li><b>Umtopfen</b>Alle zwei bis drei Jahre im Frühjahr, in einen nur wenig größeren, eher flachen Topf mit Abzugsloch und lockerer Erde, etwa Bonsaierde.</li>
+      <li><b>Wenn Blätter fallen</b>Meist liegt es an einem neuen Standort, Zugluft, zu wenig Licht oder unregelmäßigem Gießen. Hell und fest stellen, gleichmäßig gießen, dann treibt er nach einigen Wochen wieder aus. Gelbe Blätter heißen meist: zu nass.</li>
+    </ul>
+    <p class="src">Pflegeangaben nach dem Ratgeber von finestgreen.de, Stand Dezember 2026.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap glass">
+    <svg viewBox="0 0 120 170" aria-hidden="true">
+      <path d="M20 40 h80 l-6 120 h-68z" fill="#8fc7d8" opacity=".18" stroke="#bfe3ee" stroke-width="2"/>
+      <path d="M24 96 h72 l-4 64 h-64z" fill="#4a3324"/><path d="M24 96 h72" stroke="#6b4a33" stroke-width="3"/>
+      <path d="M60 150 C58 120 62 90 60 40 C60 25 62 15 64 6" stroke="var(--trunk)" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M60 150 c-8 4 -14 10 -18 14 M60 150 c6 6 12 8 18 12 M60 146 c-4 6 -2 12 0 16" stroke="#e9dcc0" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <ellipse cx="50" cy="22" rx="11" ry="6" fill="var(--leaf)" transform="rotate(-30 50 22)"/>
+      <ellipse cx="74" cy="14" rx="11" ry="6" fill="var(--leaf)" transform="rotate(25 74 14)"/>
+    </svg>
+    <div>
+      <h2>Erst das Glas, dann ein richtiger Topf</h2>
+      <ol>
+        <li>Dein Steckling steht in Erde, aber das Glas hat kein Abzugsloch. Gieß deshalb sparsam: nur, wenn die Erde oben trocken ist, und nur so viel, dass unten im Glas kein Wasser steht.</li>
+        <li>Topf ihn um, am besten in den ersten Wochen nach Weihnachten, spätestens im Frühjahr: in einen kleinen Topf mit Abzugsloch und lockerer, durchlässiger Erde, etwa Bonsai- oder Grünpflanzenerde mit etwas Sand. Der Topf darf nur wenig größer sein als der Wurzelballen.</li>
+        <li>Löse den Ballen vorsichtig aus dem Glas, ohne an den jungen Wurzeln zu reißen. Setz ihn nicht tiefer, als er vorher stand, gieß ihn an und lass das überschüssige Wasser ablaufen.</li>
+        <li>Danach ein paar Wochen Ruhe an einem hellen, festen Platz. Mit dem ersten Schnitt wartest du, bis er sichtbar neu austreibt. Ab dann gilt die Pflege oben.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band warn">
+  <div class="wrap">
+    <h2>Gut zu wissen</h2>
+    <p>Beim Schneiden tritt weißer Milchsaft aus. Er reizt die Haut und macht Flecken, also am besten Handschuhe tragen und den Saft mit einem Tuch abtupfen. Wie alle Ficus-Arten ist der Ficus Ginseng leicht giftig: Haustiere sollten nicht an ihm knabbern.</p>
+  </div>
+</section>
+
+<footer class="band">
+  <p>Frohe Weihnachten!</p>
+  <p style="font-size:24px;margin-top:6px">Dein Onkel Stefan</p>
+  <small>Weihnachten 2026</small>
+</footer>
+</main>
+
+<script>
+{
+  const names={oskar:"Oskar",anna:"Anna",anton:"Anton"};
+  const forEl=document.getElementById("for");
+  const setName=()=>{
+    const seg=location.pathname.split("/").filter(Boolean).pop()||"";
+    const n=names[seg.toLowerCase()]||names[(location.hash||"").slice(1).toLowerCase()];
+    if(!n)return;
+    forEl.textContent="Für "+n;
+    document.title="Ein Ficus für "+n;
+  };
+  setName();
+  addEventListener("hashchange",setName);
+  document.querySelector(".go").addEventListener("click",e=>{
+    e.preventDefault();
+    document.getElementById("geschichte").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+  });
+
+  const NS="http://www.w3.org/2000/svg";
+  const leaf=(g,x,y,r,rot,d,cls)=>{
+    const e=document.createElementNS(NS,"ellipse");
+    e.setAttribute("cx",x);e.setAttribute("cy",y);e.setAttribute("rx",r);e.setAttribute("ry",r*.55);
+    e.setAttribute("transform","rotate("+rot+" "+x+" "+y+")");
+    e.setAttribute("fill",["#4f9e60","#5fae6e","#3f8a52","#72bd7e"][Math.floor(Math.random()*4)]);
+    if(cls){e.setAttribute("class",cls);e.style.setProperty("--d",d+"s");}
+    g.appendChild(e);
+  };
+  const clouds=[[90,196,46],[292,216,48],[262,104,44],[140,126,44],[205,140,40],[200,100,34]];
+  const L=document.getElementById("leaves");
+  clouds.forEach(([cx,cy,r],i)=>{
+    for(let k=0;k<22;k++){
+      const a=Math.random()*Math.PI*2,d=Math.sqrt(Math.random())*r;
+      leaf(L,cx+Math.cos(a)*d,cy+Math.sin(a)*d*.7,9+Math.random()*4,Math.random()*180,1.6+i*.15+Math.random()*.6,"pop");
+    }
+  });
+  // red berries like baubles
+  [[110,205],[280,230],[250,96],[150,120],[214,128]].forEach(([x,y],i)=>{
+    const c=document.createElementNS(NS,"circle");
+    c.setAttribute("cx",x);c.setAttribute("cy",y);c.setAttribute("r",5);c.setAttribute("fill","var(--berry)");
+    c.setAttribute("class","pop");c.style.setProperty("--d",(3+i*.2)+"s");L.appendChild(c);
+  });
+
+  // cut demo
+  const tip=document.getElementById("tip"),base=document.getElementById("base"),nl=document.getElementById("newLeaves");
+  [[156,120,-30],[160,96,30],[158,74,-25],[158,54,30],[157,40,-10]].forEach(([x,y,r])=>leaf(tip,x+(r>0?10:-10),y,11,r));
+  [[150,176,-30],[152,160,30]].forEach(([x,y,r])=>leaf(base,x+(r>0?10:-10),y,11,r));
+  [[96,96,-40],[110,112,20],[206,96,40],[192,112,-20],[90,88,10],[212,88,-10]].forEach(([x,y,r])=>leaf(nl,x,y,11,r));
+  const svg=document.getElementById("cutSvg"),sc=document.getElementById("scissors"),step=document.getElementById("step");
+  const txt0=step.textContent;
+  document.getElementById("doCut").addEventListener("click",()=>{
+    if(svg.classList.contains("cutdone"))return;
+    sc.setAttribute("opacity","1");
+    step.textContent="Schnitt über dem dritten Blatt.";
+    setTimeout(()=>{svg.classList.add("cutdone");sc.setAttribute("opacity","0");},500);
+    setTimeout(()=>{step.textContent="Ein paar Wochen später: zwei neue Triebe, wo vorher einer war.";},2300);
+  });
+  document.getElementById("reset").addEventListener("click",()=>{
+    svg.classList.remove("cutdone");sc.setAttribute("opacity","0");step.textContent=txt0;
+  });
+
+  // snow
+  const cv=document.getElementById("snow"),ctx=cv.getContext("2d");
+  const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let W=0,H=0,flakes=[];
+  const size=()=>{const dpr=devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);};
+  size();addEventListener("resize",size);
+  const n=Math.min(120,Math.round(innerWidth/9));
+  for(let i=0;i<n;i++)flakes.push({x:Math.random()*W,y:Math.random()*H,r:.8+Math.random()*2.4,s:.3+Math.random()*.9,w:Math.random()*6});
+  const paint=()=>{
+    ctx.clearRect(0,0,W,H);ctx.fillStyle="rgba(255,255,255,.75)";
+    for(const f of flakes){ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,7);ctx.fill();}
+  };
+  const tick=t=>{
+    for(const f of flakes){f.y+=f.s;f.x+=Math.sin(t/1400+f.w)*.35;if(f.y>H+4){f.y=-4;f.x=Math.random()*W;}}
+    paint();requestAnimationFrame(tick);
+  };
+  if(still)paint();else requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>
