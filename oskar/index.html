@@ -74,6 +74,9 @@ button.ghost{background:transparent;color:var(--gold)}
 .warn .wrap{max-width:760px}
 .warn h2{font-size:32px}
 
+.ki{background:#163a2e}.ki .wrap{max-width:760px}.ki .btns a{display:inline-flex;align-items:center;text-decoration:none}
+.ki .note{font-size:15px;color:var(--soft);margin-top:12px;min-height:1.4em}
+.ki code{background:#0e2a21;padding:2px 6px;border-radius:6px}
 footer{text-align:center}
 footer p{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(26px,4vw,34px);color:var(--gold);margin:0}
 footer small{display:block;color:var(--soft);margin-top:10px;font-size:14px}
@@ -213,6 +216,19 @@ footer small{display:block;color:var(--soft);margin-top:10px;font-size:14px}
   </div>
 </section>
 
+<section class="band ki" id="ki">
+  <div class="wrap">
+    <h2>Noch etwas zum Mitnehmen: KI richtig nutzen</h2>
+    <p>Ein Baum wächst mit guter Pflege, ein Kopf mit gutem Werkzeug. KI-Assistenten wie ChatGPT, Claude oder Gemini sind so ein Werkzeug, wenn man weiß, wie man mit ihnen spricht. Ich habe für euch zusammengeschrieben, was ich in einem Kurs und in vielen Monaten Praxis gelernt habe: wie man gute Aufträge formuliert, wie man mit KI lernt, wie man Antworten prüft und wo die Fallen liegen.</p>
+    <p>Die Datei ist so geschrieben, dass ihr sie direkt eurer KI geben könnt. Ladet sie herunter oder kopiert den Text, gebt ihn in einen neuen Chat und schreibt dazu: <em>„Lies diesen Leitfaden und bring mir Schritt für Schritt bei, wie ich dich besser nutze.“</em> Dann wird die KI zu eurem Coach.</p>
+    <div class="btns">
+      <a class="go" id="kiDl" href="/ficus/ki-grundlagen.md" download="KI-Grundlagen.md">Leitfaden herunterladen</a>
+      <button id="kiCopy" type="button" class="ghost">Text kopieren</button>
+    </div>
+    <p class="note" id="kiNote" aria-live="polite"></p>
+  </div>
+</section>
+
 <footer class="band">
   <p>Frohe Weihnachten!</p>
   <p style="font-size:24px;margin-top:6px">Euer Onkel Stefan</p>
@@ -278,6 +294,16 @@ footer small{display:block;color:var(--soft);margin-top:10px;font-size:14px}
   });
   document.getElementById("reset").addEventListener("click",()=>{
     svg.classList.remove("cutdone");sc.setAttribute("opacity","0");step.textContent=txt0;
+  });
+
+  // KI-Leitfaden kopieren
+  const kn=document.getElementById("kiNote");
+  document.getElementById("kiCopy").addEventListener("click",async()=>{
+    try{
+      const t=await (await fetch("/ficus/ki-grundlagen.md")).text();
+      await navigator.clipboard.writeText(t);
+      kn.textContent="Kopiert. Jetzt in einen neuen KI-Chat einfügen.";
+    }catch(e){kn.textContent="Kopieren hat nicht geklappt. Nimm den Knopf zum Herunterladen.";}
   });
 
   // snow
